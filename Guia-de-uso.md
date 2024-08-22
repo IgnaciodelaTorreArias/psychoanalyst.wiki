@@ -28,7 +28,7 @@ Las entradas son consideradas archivos *.csv. Cada entrada tiene un nombre defin
 
 ## Como se ven
 
-![Common-Example](/assets/Common-Example.drawio.png)
+![Common-Example](https://github.com/user-attachments/assets/96659dfa-9f82-423e-8e13-470bfb9eb3c7)
 
 * Las partes rojas: son partes que serán eliminadas, se consideran datos basura, al menos para lo que se busca hacer, ya que serán eliminadas su contenido no importa (incluso pueden estar vacías).
     - La columnas de Estado
@@ -127,7 +127,7 @@ Hay algunas entradas especiales que pueden seguir diferentes reglas, estas entra
 
 Esta es una tabla con datos extras sobre los encuestados. Estos datos se pueden conseguir mediante la realización de otro examen.
 
-![Personal-Data](/assets/Personal-Data.drawio.png)
+![Personal-Data](https://github.com/user-attachments/assets/03b07777-f750-4f96-b957-9e03ea812a14)
 
 Resalta que:
 * Nuevamente el orden de las respuestas importa.
