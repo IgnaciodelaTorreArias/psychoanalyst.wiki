@@ -4,11 +4,11 @@
 
 En la aplicación se encuentran dentro de la sección:
 
-![Processes](/assets/Processes.png)
+<img width="303" alt="Processes" src="https://github.com/user-attachments/assets/4620df38-f4dc-48a6-b843-e207054b022a">
 
 > Show Log no es un proceso, pero es lo que nos permite ver las acciones realizadas por estos.
 
-![Processes-Diagram](/assets/Processes-Diagram.drawio.png)
+![Processes-Diagram drawio](https://github.com/user-attachments/assets/b3adee12-e78f-4bec-8449-6ec886ff8801)
 
 ### Notas: 
 
